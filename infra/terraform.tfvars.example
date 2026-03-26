@@ -1,0 +1,4 @@
+# project_id    = "your-gcp-project-id"
+# region        = "us-central1"
+# wa_verify_token = "your-verify-token"
+# jwt_secret_key  = "change-me-to-a-secure-random-string"

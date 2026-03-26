@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+backend/.ruff_cache/
+
+# Environment
+.env
+backend/.env
+
+# Credentials
+service-account.json
+backend/service-account.json
+
+# Terraform
+infra/.terraform/
+infra/*.tfstate
+infra/*.tfstate.backup
+infra/.terraform.lock.hcl
+infra/terraform.tfvars
+infra/plan_out
+infra/.infracost/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Tools
+.chunking.yaml
